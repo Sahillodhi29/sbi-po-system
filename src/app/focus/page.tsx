@@ -10,6 +10,7 @@ import { addDays, cn, todayStr } from "@/lib/utils";
 import { Bars } from "@/components/Charts";
 import { PageHeader, ProgressRing, Stat } from "@/components/ui";
 
+
 const PRESETS: [number, number][] = [
   [25, 5],
   [50, 10],
